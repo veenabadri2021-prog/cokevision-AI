@@ -2,9 +2,9 @@
 import plotly.express as px
 import streamlit as st
 
-from src.features import measure_pores, porosity
-from src.preprocessing import denoise, load_gray
-from src.segmentation import draw_outlines, segment_pores
+from features import measure_pores, porosity
+from preprocessing import denoise, load_gray
+from segmentation import draw_outlines, segment_pores
 
 st.set_page_config(page_title="CokeVision AI", layout="wide")
 st.markdown("""<style>
